@@ -1,8 +1,7 @@
-# Python_Practical--Anshu_Kumar_RU-25-1024
 # Python Programming Practical Assignment
 
-**Name:** Anshu Kumar  
-**Roll Number: RU-25-10241
+Name: Anshu Kumar  
+Roll Number: RU-25-10241
 
 This project contains 10 Python practical programs, two from each of the five units.
 
